@@ -7,13 +7,15 @@ author_profile: true
 
 Reviewers 
 ------
+* ACM Web (WWW) 2027
+* The 41st Annual AAAI Conference on Artificial Intelligence 2027
 * The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026
 * IEEE Transactions on Pattern Analysis and Machine Intelligence 2025 
 * npj Health System 2025
 * Scientific Reports, Spring Nature, 2025
 * Machine Learning, Spring Nature, 2025 
 * 2023-2025 AAAI Conference on Artificial Intelligence
-* IEEE Transactions on Neural Networks and Learning Systems (TNNLS) 2022-2025
+* IEEE Transactions on Neural Networks and Learning Systems (TNNLS) 2022-2026
 * International Workshop on Trustable, Verifiable and Auditable Federated Learning in Conjunction with AAAI 2022 (FL-AAAI-22) 
 * IEEE Transactions on Cloud Computing 2021 (TCC2021)
 * IEEE Transactions on Dependable and Secure Computing 2021 (TDSC 2021)
