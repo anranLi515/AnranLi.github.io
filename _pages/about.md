@@ -23,7 +23,7 @@ Work Experience
 
 Recent News
 ------
-1. [2026.12.19] Our paper "How Far Have Large Language Models Advanced in Ophthalmology? A Systematic Review of Their Development, Evaluation, and Readiness for Clinical Use" was accepted by The Lancet Digital Health. Congratulations to Hyunjae! 
+1. [2026.12.19] Our paper "How Far Have Large Language Models Advanced in Ophthalmology? A Systematic Review of Their Development and Clinical Evaluation" was accepted by The Lancet Digital Health. Congratulations to Hyunjae! 
 2. [2026.11.18] Our paper "Towards Interpretable Federated Learning" was accepted by the Journal of Computer Science and Technology 2026 as a survey paper. 
 3. [2026.11.04] Our paper "LeJOT: Human-in-the-Loop Cost-Aware Databricks Workflow Orchestration" was accepted as a poster in IAAI 2027 and received the **AAAI Deployed Application Award**. Congratulations to all! 
 4. [2026.11.03] Our team won three second-place awards and one third-place award in the [2026 National Big Data and Computational Intelligence Challenge](https://challenge.pazhoulab-huangpu.com/#home) (2/269, 2/249, 2/182, 3/615). Congratulations to all! 
